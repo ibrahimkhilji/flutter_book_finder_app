@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753676395840",
+    "project_id": "book-finder-f039d",
+    "storage_bucket": "book-finder-f039d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753676395840:android:3ce5055d93c231530306a5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_book_finder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqVX8GMA1Wrm0zRrUMbkdLvoPRGoMspfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
